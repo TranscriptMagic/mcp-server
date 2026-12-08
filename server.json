@@ -1,21 +1,17 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.transcriptmagic/transcript-magic",
-  "description": "Video transcripts from YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Rumble, Twitch, and Kick.",
-  "version": "1.0.0",
-  "websiteUrl": "https://transcriptmagic.com",
-  "repository": {
-    "url": "https://github.com/TranscriptMagic/mcp-server",
-    "source": "github"
-  },
+  "title": "TranscriptMagic",
+  "description": "Transcripts of YouTube, TikTok, Instagram, Facebook, X, Rumble, LinkedIn and podcast episodes.",
+  "version": "1.1.0",
+  "websiteUrl": "https://transcriptmagic.com/mcp/",
+  "repository": { "url": "https://github.com/TranscriptMagic/mcp-server", "source": "github" },
+  "icons": [
+    { "src": "https://transcriptmagic.com/favicon.svg", "mimeType": "image/svg+xml" },
+    { "src": "https://transcriptmagic.com/logo.png", "mimeType": "image/png" }
+  ],
   "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://mcp.transcriptmagic.com/mcp"
-    },
-    {
-      "type": "sse",
-      "url": "https://mcp.transcriptmagic.com/sse"
-    }
+    { "type": "streamable-http", "url": "https://mcp.transcriptmagic.com/mcp" },
+    { "type": "sse", "url": "https://mcp.transcriptmagic.com/sse" }
   ]
 }
