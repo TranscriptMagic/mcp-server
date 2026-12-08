@@ -16,8 +16,10 @@ No installation required. Connect it to Claude Desktop, Cursor, Windsurf, Cline,
 
 | Tool | Description | Cost |
 |------|-------------|------|
-| `transcribe` | Transcript from any supported link: YouTube (videos, Shorts, clips), TikTok, Instagram, Facebook, X, LinkedIn, Rumble, Twitch and Kick clips, Spotify and Apple Podcasts episodes. Works out the platform from the link (share links and pasted share text are fine). Timestamps, plain text or SRT; long transcripts come in parts (`max_chars` / `offset`). Long videos and episodes return a `job_id` after ~45 s. | 1 credit a video; podcasts 10 credits / audio-hour (Plus & Pro) |
+| `transcribe` | Transcript from any supported link: YouTube (videos, Shorts, clips), TikTok, Instagram, Facebook, X, LinkedIn, Rumble, Twitch and Kick clips, Spotify and Apple Podcasts episodes. Works out the platform from the link (share links and pasted share text are fine). The header has the title, creator, date and views; YouTube takes a caption `language`. Timestamps, plain text or SRT; long transcripts come in parts (`max_chars` / `offset`). Long videos and episodes return a `job_id` after ~45 s. | 1 credit a video; podcasts 10 credits / audio-hour (Plus & Pro) |
 | `transcribe_many` | Up to 10 links in one call, run in parallel. | 1 credit a video |
+| `list_videos` | The newest videos of a YouTube channel, TikTok profile or Instagram profile, with dates, lengths and views. | Free |
+| `creator_alerts` | Follow a creator (paid plans: Starter 3, Plus 10, Pro 30): each new video is transcribed, saved and emailed to you. | 1 credit per new video |
 | `get_job_status` | The transcript of a long video or podcast episode once it's ready, or its progress. | Free |
 | `list_saved_transcripts` | Searches saved transcripts by words, link or platform, with the text around each match. Paid plans. | Free |
 | `get_saved_transcript` | One saved transcript in full, by id or link. Paid plans. | Free |
@@ -78,6 +80,12 @@ Point it at `https://mcp.transcriptmagic.com/mcp` (streamable HTTP). For older c
 
 > "Find the video I transcribed last month where they talked about pricing."
 
+> "Transcribe the last 5 videos from youtube.com/@mkbhd and list the products he reviewed."
+
+> "Follow @nasa on Instagram and email me a transcript of every new Reel."
+
+> "Get this video's Spanish captions: https://www.youtube.com/watch?v=…"
+
 > "Transcribe these five TikToks and compare their hooks: …"
 
 > "How many credits do I have left?"
@@ -88,7 +96,7 @@ Point it at `https://mcp.transcriptmagic.com/mcp` (streamable HTTP). For older c
 
 Credits are tied to your TranscriptMagic account. Sign in once via OAuth from your MCP client, then top up at [transcriptmagic.com/dashboard/account](https://transcriptmagic.com/dashboard/account/) when you run low. New accounts come with free credits to try the server.
 
-`get_job_status`, `list_saved_transcripts`, `get_saved_transcript`, `get_credit_balance` and `get_upgrade_link` are free and never consume credits.
+`list_videos`, `get_job_status`, `list_saved_transcripts`, `get_saved_transcript`, `get_credit_balance` and `get_upgrade_link` are free and never consume credits. Creator alerts use 1 credit per new video transcribed.
 
 ---
 
