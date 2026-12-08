@@ -15,19 +15,17 @@ No installation required. Connect it to Claude Desktop, Cursor, Windsurf, Cline,
 
 | Tool | Description | Cost |
 |------|-------------|------|
-| `transcribe_youtube` | Transcript from a YouTube URL (watch, youtu.be, or Shorts). | 1 credit |
-| `transcribe_tiktok` | Transcript from a TikTok URL (`tiktok.com/@user/video/...` or `vm.tiktok.com`). | 1 credit |
-| `transcribe_instagram` | Transcript from an Instagram URL (`/reel/`, `/p/`, `/tv/`). | 1 credit |
-| `transcribe_facebook` | Transcript from a Facebook URL (`facebook.com/watch`, `fb.watch`, Reels). | 1 credit |
-| `transcribe_linkedin` | Transcript from a public LinkedIn post with video (`linkedin.com/posts/...`, `/feed/update/...`). | 1 credit |
-| `transcribe_rumble` | Transcript from a Rumble video with captions (`rumble.com/v....html`). | 1 credit |
-| `transcribe_twitter` | Transcript from an X (Twitter) video tweet (`x.com/.../status/...`), under 2 minutes. | 1 credit |
-| `transcribe_twitch` | Transcript from a Twitch **clip** (`clips.twitch.tv/...` or `twitch.tv/{channel}/clip/...`). Clips only, not VODs or live streams. | 1 credit |
-| `transcribe_kick` | Transcript from a Kick **clip** (`kick.com/{channel}/clips/...` or `kick.com/{channel}?clip=...`). Clips only, not VODs or live streams. | 1 credit |
-| `transcribe_podcast` | Transcript from a Spotify or Apple Podcasts episode. Long episodes return a job ID to check with `get_podcast_status`. | 10 credits / audio-hour (Plus & Pro) |
-| `get_podcast_status` | Checks a podcast job and returns the transcript when it's ready. | Free |
-| `get_credit_balance` | Returns remaining credits and current plan. | Free |
-| `list_recent_transcripts` | Lists recent transcripts saved to your account, with previews. | Free |
+| `transcribe` | Transcript from any supported link: YouTube (videos, Shorts, clips), TikTok, Instagram, Facebook, X, LinkedIn, Rumble, Twitch and Kick clips, Spotify and Apple Podcasts episodes. Works out the platform from the link (share links and pasted share text are fine). Timestamps, plain text or SRT; long transcripts come in parts (`max_chars` / `offset`). Long videos and episodes return a `job_id` after ~45 s. | 1 credit a video; podcasts 10 credits / audio-hour (Plus & Pro) |
+| `transcribe_many` | Up to 10 links in one call, run in parallel. | 1 credit a video |
+| `get_job_status` | The transcript of a long video or podcast episode once it's ready, or its progress. | Free |
+| `list_saved_transcripts` | Searches saved transcripts by words, link or platform, with the text around each match. Paid plans. | Free |
+| `get_saved_transcript` | One saved transcript in full, by id or link. Paid plans. | Free |
+| `get_credit_balance` | Credits left, plan, and when the next credits arrive. | Free |
+| `get_upgrade_link` | A checkout link for a plan or a credit pack, for the signed-in account. | Free |
+
+Every result ends with the credits used and left. Errors say whether to retry and what to do next (`[code: … · retry: yes|no · not charged]`, also in `structuredContent.error`). Failures, and the same link again in the same conversation, are free.
+
+**Prompts:** `twitter_thread`, `linkedin_post`, `blog_post`, `reddit_post`, `instagram_caption`, `youtube_description`, `email_newsletter`, `faq` — each takes a `url` and turns its transcript into that format.
 
 Public videos only. Does not work on private, age-restricted, or login-walled videos. Twitch and Kick clips without captions are transcribed with AI automatically, at the same 1-credit price.
 
@@ -77,7 +75,9 @@ Point it at `https://mcp.transcriptmagic.com/mcp` (streamable HTTP). For older c
 
 > "Transcribe this Twitch clip and write a YouTube Shorts caption for it: https://clips.twitch.tv/…"
 
-> "List my last 10 transcripts and summarize the Instagram ones."
+> "Find the video I transcribed last month where they talked about pricing."
+
+> "Transcribe these five TikToks and compare their hooks: …"
 
 > "How many credits do I have left?"
 
@@ -87,7 +87,7 @@ Point it at `https://mcp.transcriptmagic.com/mcp` (streamable HTTP). For older c
 
 Credits are tied to your TranscriptMagic account. Sign in once via OAuth from your MCP client, then top up at [transcriptmagic.com/dashboard/account](https://transcriptmagic.com/dashboard/account) when you run low. New accounts come with free credits to try the server.
 
-`get_credit_balance`, `list_recent_transcripts`, and `get_podcast_status` are free and never consume credits.
+`get_job_status`, `list_saved_transcripts`, `get_saved_transcript`, `get_credit_balance` and `get_upgrade_link` are free and never consume credits.
 
 ---
 

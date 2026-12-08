@@ -3,7 +3,7 @@
   "name": "com.transcriptmagic/transcript-magic",
   "title": "TranscriptMagic",
   "description": "Transcripts of YouTube, TikTok, Instagram, Facebook, X, Rumble, LinkedIn and podcast episodes.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://transcriptmagic.com/mcp/",
   "repository": { "url": "https://github.com/TranscriptMagic/mcp-server", "source": "github" },
   "icons": [
