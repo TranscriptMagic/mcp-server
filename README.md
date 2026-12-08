@@ -5,7 +5,8 @@ Remote [Model Context Protocol](https://modelcontextprotocol.io) server that let
 - **Hosted:** `https://mcp.transcriptmagic.com/mcp`
 - **Transport:** Streamable HTTP (and legacy SSE)
 - **Auth:** OAuth 2.0 (Sign in with Google)
-- **Pricing:** 1 credit per video or clip transcript. Podcasts (Plus & Pro plans) are 10 credits per audio-hour. New accounts get free credits — see [transcriptmagic.com](https://transcriptmagic.com).
+- **Pricing:** 1 credit per video or clip transcript. Podcasts (Plus & Pro plans) are 10 credits per audio-hour. New accounts get free credits — see [transcriptmagic.com](https://transcriptmagic.com/).
+- **Overview:** [TranscriptMagic MCP server page](https://transcriptmagic.com/mcp/)
 
 No installation required. Connect it to Claude Desktop, Cursor, Windsurf, Cline, or any MCP-compatible client using the URL above.
 
@@ -85,7 +86,7 @@ Point it at `https://mcp.transcriptmagic.com/mcp` (streamable HTTP). For older c
 
 ## Pricing & credits
 
-Credits are tied to your TranscriptMagic account. Sign in once via OAuth from your MCP client, then top up at [transcriptmagic.com/dashboard/account](https://transcriptmagic.com/dashboard/account) when you run low. New accounts come with free credits to try the server.
+Credits are tied to your TranscriptMagic account. Sign in once via OAuth from your MCP client, then top up at [transcriptmagic.com/dashboard/account](https://transcriptmagic.com/dashboard/account/) when you run low. New accounts come with free credits to try the server.
 
 `get_job_status`, `list_saved_transcripts`, `get_saved_transcript`, `get_credit_balance` and `get_upgrade_link` are free and never consume credits.
 
@@ -97,16 +98,17 @@ Credits are tied to your TranscriptMagic account. Sign in once via OAuth from yo
 - We store transcripts in your account history so you can list them later. Delete from the dashboard at any time.
 - OAuth scope is limited to identifying your TranscriptMagic account — no Google Drive, Gmail, or other Google data is read.
 
-Full policy: [transcriptmagic.com/privacy](https://transcriptmagic.com/privacy)
+Full policy: [transcriptmagic.com/privacy](https://transcriptmagic.com/privacy/)
 
 ---
 
 ## Links
 
-- **Website:** [transcriptmagic.com](https://transcriptmagic.com)
-- **Web app:** [transcriptmagic.com/youtube](https://transcriptmagic.com/youtube), [/tiktok](https://transcriptmagic.com/tiktok), [/instagram](https://transcriptmagic.com/instagram), [/facebook](https://transcriptmagic.com/facebook)
-- **REST API:** [docs.transcriptmagic.com](https://docs.transcriptmagic.com)
-- **MCP per-platform pages:** [/youtube-transcript-mcp](https://transcriptmagic.com/youtube-transcript-mcp), [/tiktok-transcript-mcp](https://transcriptmagic.com/tiktok-transcript-mcp), [/instagram-transcript-mcp](https://transcriptmagic.com/instagram-transcript-mcp), [/facebook-transcript-mcp](https://transcriptmagic.com/facebook-transcript-mcp)
+- **Website:** [transcriptmagic.com](https://transcriptmagic.com/)
+- **MCP server overview:** [transcriptmagic.com/mcp](https://transcriptmagic.com/mcp/)
+- **Web app:** [YouTube](https://transcriptmagic.com/youtube/), [TikTok](https://transcriptmagic.com/tiktok/), [Instagram](https://transcriptmagic.com/instagram-video-to-text/), [Facebook](https://transcriptmagic.com/facebook/), [podcasts](https://transcriptmagic.com/podcast-transcript/)
+- **REST API:** [overview and pricing](https://transcriptmagic.com/api/), [docs.transcriptmagic.com](https://docs.transcriptmagic.com)
+- **MCP per-platform pages:** [/youtube-transcript-mcp](https://transcriptmagic.com/youtube-transcript-mcp/), [/tiktok-transcript-mcp](https://transcriptmagic.com/tiktok-transcript-mcp/), [/instagram-transcript-mcp](https://transcriptmagic.com/instagram-transcript-mcp/), [/facebook-transcript-mcp](https://transcriptmagic.com/facebook-transcript-mcp/)
 
 ---
 
