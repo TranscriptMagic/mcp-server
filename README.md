@@ -1,5 +1,7 @@
 # TranscriptMagic MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-transcriptmagic-mcp-server-cc521a70/badge.svg)](https://www.tensorblock.co/mcp/servers/github-transcriptmagic-mcp-server-cc521a70)
+
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server that lets AI assistants generate transcripts from **YouTube, TikTok, Instagram, Facebook, LinkedIn, Rumble, and X (Twitter)** videos, **Twitch and Kick** clips, and **Spotify and Apple Podcasts** episodes.
 
 - **Hosted:** `https://mcp.transcriptmagic.com/mcp`
